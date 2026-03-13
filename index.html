@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🍃 GlutenFree Finder</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="light-theme">
+    <header>
+      <div class="container">
+        <button id="themeToggle" class="theme-btn">🌙</button>
+        <h1>🍃 GlutenFree Finder</h1>
+        <p>Restaurants sans gluten près de chez vous</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="search-glass">
+        <div class="location-input">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Ville ou adresse..."
+          />
+          <button id="geoBtn" class="geo-btn">📍 Ma position</button>
+        </div>
+        <div class="filters">
+          <select id="cuisineFilter">
+            <option>Toute cuisine</option>
+            <option>Italien</option>
+            <option>Français</option>
+            <option>Asiatique</option>
+            <option>Végétarien</option>
+          </select>
+          <select id="safetyFilter">
+            <option>Tous niveaux</option>
+            <option>Or</option>
+            <option>Argent</option>
+            <option>Bronze</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="restaurantsList" class="restaurants-grid">
+        <!-- Cards générées -->
+      </div>
+
+      <div id="mapPlaceholder" class="map-glass" style="display: none">
+        🗺️ Carte géolocalisée (intégrez Google Maps)
+      </div>
+    </main>
+
+    <!-- Bouton Back to Top -->
+    <button id="backToTop" class="back-to-top" title="Retour en haut">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
